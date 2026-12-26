@@ -127,6 +127,7 @@ footer {
 <footer>
   Deen Connect © 2026
 </footer>
+  <script type="module">
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyBGbQFeRNvB_RlVmaM9nEIUC04OtAzx-ws",
@@ -137,6 +138,9 @@ const firebaseConfig = {
   appId: "1:10576464709:web:6c89bde1a2d88715c28c2c",
   measurementId: "G-3GZXZF5EME"
 };
-
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+</script>
 </body>
 </html>
